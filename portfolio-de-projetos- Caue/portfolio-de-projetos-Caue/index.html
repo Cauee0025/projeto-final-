@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Meu portfólio</title>
+</head>
+
+<body>
+    <header class="container text-center">
+        <img src="img/avatar caue.png" alt="avatar da Natiele" class="rounded-circle" width="150" height="150"
+            srcset="">
+        <p class="lead">Eu sou o Cauee</p>
+        <h1>Eu sou estudante</h1>
+        <p>Sou aluno de Programação no 3º ano do Ensino Médio, já desenvolvemos alguns projetos esse ano.</p>
+        <p>Minhas habilidades</p>
+        <div>
+            <p class="badge bg-secondary">Informática</p>
+            <p class="badge bg-secondary">Video Game</p>
+            <p class="badge bg-secondary"> Scratch</p>
+            <p class="badge bg-secondary">JavaScript</p>
+        </div>
+    </header>
+    <main class="container mt-5">
+        <h2>Meus projetos</h2>
+        <div class="row">
+            <!-- Projeto 1 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="img/projeto 1.png" class="card-img-top" alt="Imagem Projeto Monalisa">
+                    <div class="card-body">
+                        <h5 class="card-title"> Monalisa</h5>
+                        <p class="card-text">Este projeto foi desenvolvido pelo editor P5JS, no JavaScript, onde objetivo é com que a figura movimente os olhos de acordo com o movimento do mouse, explorando formas geometricas e comandos no JavaScript.
+                        </p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal1">Veja
+                            o projeto</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Projeto 2 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="img/projeto2.png" class="card-img-top" alt="Imagem do projeto Quente Frio">
+                    <div class="card-body">
+                        <h5 class="card-title">Quente Frio; outro projeto do JavaScript</h5>
+                        <p class="card-text">Este projeto também desenvolvido no JavaScript, onde realizamos um jogo, que a cada aproximação do ponto a circunferência aumenta, se estiver longe, e diminui se estiver perto do ponto.</p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal2">Veja
+                            o projeto</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projeto 3 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="img/projeto 3.png" class="card-img-top" alt="Imagem do projeto Jogo de Coorrida">
+                    <div class="card-body">
+                        <h5 class="card-title">Jogo de Corrida
+                        </h5>
+                        <p class="card-text">Este projeto Scratch é um jogo de corrida, os jadores são emojis, que disputam uma pequena corrida, utilizando quatro jogares, o projeto desenvolvido no P5JS do JavaScript, muito divertido.
+                        </p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal3">Veja
+                            o projeto</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal 1 -->
+    <div class="modal" id="modal1" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">MEUS PROJETOS: Monalisa</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>O projeto quando olhamos para a Monalisa, a impressão ótica é de que o olhar dela nos acompanha, independentemente da posição onde estamos.</p>
+                    <p> Se estivermos à esquerda, ela olhará para nós. Da mesma forma, se estivermos à direita, ela também olhará para nós.</p>
+                    <p>Neste projeto faremos uma brincadeira com a pupila do olho, que irá sempre acompanhar o cursor do mouse.</p>
+                    <img src="img/projeto 1.png" class="img-fluid w-100"
+                        alt="Imagem representativa do projeto de uma biblioteca online">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://editor.p5js.org/NatieleProfessora/sketches/BF22nKMwd">Ver projeto ao vivo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal 2 -->
+    <div class="modal" id="modal2" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">MEUS PROJETOS:Quente Frio </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p> No projeto Quente e Frio, começaremos a entender um pouco mais sobre como trabalhar com números aleatórios, uma vez que o ponto estará oculto na tela.
+                    </p>
+                    <p> Sendo assim, cabe a nós encontrá-lo, mas imagine que não sabemos exatamente onde o ponto oculto está e precisamos que alguém diga se estamos quentes (muito perto) ou frios (muito longe).</p>
+                    <p> Essa informação não será fornecida por uma pessoa, mas pelo próprio computador. Para conseguirmos calcular o valor da distância entre o cursor do mouse e o ponto oculto, vamos trabalhar com o teorema de Pitágoras.
+                    <p>Ao executar o código, o ponto fica oculto na tela de prévia à direita. Como dissemos, o objetivo será encontrar o ponto oculto. Se estivermos muito longe dele, o círculo ficará grande, representando a longa distância, mas se estivermos perto, conseguimos encontrá-lo a partir do sensor que calcula a distância entre o cursor e o ponto oculto.
+                    </p>
+                    <img src="img/projeto2.png" class="img-fluid w-100"
+                        alt="Imagem representativa do projeto de uma biblioteca online">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://editor.p5js.org/NatieleProfessora/sketches/xaiSe9_mJ">Ver projeto ao
+                        vivo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div class="modal" id="modal3" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">MEUS PROJETOS: Jogo De Corrida</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p> Ao dar play neste projeto, haverá quatro jogadores, e cada personagem terá uma tecla específica. Quando clicamos nessas teclas várias vezes, os personagens se deslocam da esquerda para a direita. Vence quem clicar mais vezes e mais rápido.</p>
+                    <p>Podemos fazer isso usando lógica de programação. Aprenderemos a criar os primeiros personagens, a linha de chegada, a verificar quem venceu o jogo, e a utilizar as teclas do teclado para movimentar os personagens. Para isso, trabalharemos com muitos conceitos importantes de programação, mas também vamos nos divertir bastante durante o processo.</p>
+                    <img src="img/projeto 3.png" alt="Projeto 3" class="img-fluid w-100">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://editor.p5js.org/NatieleProfessora/sketches/U0OvfB3Zn">Ver projeto ao vivo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="container py-5">
+        <h2>Entre em contato</h2>
+        <div>
+            <i class="bi bi-github"></i>
+            <a href="https://github.com/NatieleProf">GitHub</a>
+        </div>
+        <p class="my-5 text-center">© Copyright 2025. Produzido por Natiele</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
